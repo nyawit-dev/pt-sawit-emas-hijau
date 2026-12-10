@@ -98,7 +98,7 @@
 		justify-content: center;
 		font-weight: 800;
 		flex-shrink: 0;
-		box-shadow: 0 0 0 3px rgba(232, 185, 35, 0.25);
+		box-shadow: 0 0 0 3px rgba(217, 180, 92, 0.25);
 	}
 	.who {
 		display: flex;

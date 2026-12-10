@@ -90,8 +90,8 @@
 	}
 	.disclaimer {
 		margin-top: 52px;
-		background: rgba(232, 185, 35, 0.06);
-		border: 1px solid rgba(232, 185, 35, 0.38);
+		background: rgba(217, 180, 92, 0.06);
+		border: 1px solid rgba(217, 180, 92, 0.38);
 		border-radius: var(--radius);
 		padding: 24px 28px;
 	}

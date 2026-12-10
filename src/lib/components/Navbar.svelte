@@ -25,9 +25,9 @@
 		<a href="#beranda" class="brand" aria-label="PT Sawit Emas Hijau — beranda">
 			<span class="brand-mark" aria-hidden="true">
 				<svg viewBox="0 0 48 48" width="34" height="34">
-					<circle cx="24" cy="24" r="22" fill="#e8b923" />
-					<path d="M24 34 V16 M24 20 Q12 12 8 20 Q18 22 24 20 M24 20 Q36 12 40 20 Q30 22 24 20" stroke="#0d1f14" stroke-width="2.5" fill="none" stroke-linecap="round" />
-					<circle cx="24" cy="36" r="3" fill="#0d1f14" />
+					<circle cx="24" cy="24" r="22" fill="#d9b45c" />
+					<path d="M24 34 V16 M24 20 Q12 12 8 20 Q18 22 24 20 M24 20 Q36 12 40 20 Q30 22 24 20" stroke="#14301f" stroke-width="2.5" fill="none" stroke-linecap="round" />
+					<circle cx="24" cy="36" r="3" fill="#14301f" />
 				</svg>
 			</span>
 			<span class="brand-text">
@@ -68,7 +68,7 @@
 		position: fixed;
 		inset: 0 0 auto 0;
 		z-index: 50;
-		background: linear-gradient(180deg, rgba(10, 31, 19, 0.85), rgba(10, 31, 19, 0.45) 70%, transparent);
+		background: linear-gradient(180deg, rgba(15, 42, 28, 0.85), rgba(15, 42, 28, 0.45) 70%, transparent);
 		transition:
 			background 0.4s var(--ease-out),
 			box-shadow 0.4s var(--ease-out),
@@ -76,7 +76,7 @@
 		border-bottom: 1px solid transparent;
 	}
 	header.scrolled {
-		background: rgba(8, 26, 15, 0.82);
+		background: rgba(12, 36, 24, 0.82);
 		border-bottom-color: rgba(233, 224, 186, 0.12);
 		backdrop-filter: blur(16px) saturate(1.4);
 		-webkit-backdrop-filter: blur(16px) saturate(1.4);
@@ -98,7 +98,7 @@
 	}
 	.brand-mark {
 		display: inline-flex;
-		filter: drop-shadow(0 4px 10px rgba(232, 185, 35, 0.35));
+		filter: drop-shadow(0 4px 10px rgba(217, 180, 92, 0.35));
 	}
 	.brand-text {
 		display: flex;
@@ -170,7 +170,7 @@
 	.mobile-nav {
 		display: flex;
 		flex-direction: column;
-		background: rgba(8, 26, 15, 0.97);
+		background: rgba(12, 36, 24, 0.97);
 		backdrop-filter: blur(16px);
 		border-top: 1px solid var(--line);
 		padding: 8px 4%;

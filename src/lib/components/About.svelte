@@ -84,7 +84,7 @@
 		content: '';
 		position: absolute;
 		inset: -14px 14px 14px -14px;
-		border: 1.5px solid rgba(154, 116, 0, 0.35);
+		border: 1.5px solid rgba(138, 109, 31, 0.35);
 		border-radius: 28px;
 		pointer-events: none;
 	}

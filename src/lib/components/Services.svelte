@@ -68,8 +68,8 @@
 		width: 58px;
 		height: 58px;
 		border-radius: 16px;
-		background: rgba(232, 185, 35, 0.12);
-		border: 1px solid rgba(232, 185, 35, 0.32);
+		background: rgba(217, 180, 92, 0.12);
+		border: 1px solid rgba(217, 180, 92, 0.32);
 		display: inline-flex;
 		align-items: center;
 		justify-content: center;

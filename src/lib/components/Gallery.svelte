@@ -66,7 +66,7 @@
 	}
 	.gallery-card :global(.gallery-illus) {
 		width: 100%;
-		background: linear-gradient(180deg, #1b3a24 0%, #122419 100%);
+		background: linear-gradient(180deg, #1b3a24 0%, #16301f 100%);
 		border-bottom: 1px solid var(--line);
 		transition: transform 0.8s var(--ease-out);
 	}

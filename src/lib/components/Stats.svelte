@@ -37,7 +37,7 @@
 	.stats-band {
 		background:
 			radial-gradient(700px 300px at 15% 0%, rgba(255, 255, 255, 0.22), transparent 60%),
-			linear-gradient(135deg, #f2c531 0%, #d9a514 55%, #c9900a 100%);
+			linear-gradient(135deg, #e3c878 0%, #c9a44a 55%, #bd9a3e 100%);
 		color: var(--ink);
 	}
 	.stats-band .eyebrow {

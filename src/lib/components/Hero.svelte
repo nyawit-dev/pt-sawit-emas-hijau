@@ -6,7 +6,7 @@
 
 	onMount(() => {
 		const onScroll = () => {
-			parallax = Math.min(60, window.scrollY * 0.18);
+			parallax = Math.min(24, window.scrollY * 0.06);
 		};
 		window.addEventListener('scroll', onScroll, { passive: true });
 		return () => window.removeEventListener('scroll', onScroll);
@@ -18,7 +18,7 @@
 	<div class="hero-pattern" aria-hidden="true"></div>
 	<div class="container hero-grid">
 		<div class="hero-copy">
-			<p class="tag"><span class="blink" aria-hidden="true">●</span> Situs satire — perusahaan fiktif</p>
+			<p class="tag"><span class="breathe" aria-hidden="true">●</span> Situs satire — perusahaan fiktif</p>
 			<h1>
 				Untung dulu,<br />
 				<span class="gold">hutan kemudian.</span>
@@ -40,7 +40,7 @@
 			<div class="hero-frame">
 				<PalmPlantation className="hero-illus" />
 			</div>
-			<div class="hero-badge float-y">
+			<div class="hero-badge drift-soft">
 				<strong>Sejak 1998</strong>
 				<span>27 tahun membuka lahan</span>
 			</div>
@@ -60,15 +60,15 @@
 		padding: 176px 0 0;
 		overflow: hidden;
 		background:
-			radial-gradient(1000px 520px at 85% -10%, rgba(232, 185, 35, 0.14), transparent 60%),
+			radial-gradient(1000px 520px at 85% -10%, rgba(217, 180, 92, 0.14), transparent 60%),
 			radial-gradient(800px 500px at 8% 30%, rgba(74, 222, 128, 0.07), transparent 55%),
-			linear-gradient(180deg, #0a1f13 0%, #0c2617 100%);
+			linear-gradient(180deg, #0f2a1c 0%, #123522 100%);
 	}
 	.hero-glow {
 		position: absolute;
 		inset: -10% -20% auto;
 		height: 560px;
-		background: radial-gradient(ellipse at 70% 0%, rgba(232, 185, 35, 0.2), transparent 60%),
+		background: radial-gradient(ellipse at 70% 0%, rgba(217, 180, 92, 0.2), transparent 60%),
 			radial-gradient(ellipse at 20% 20%, rgba(143, 191, 125, 0.16), transparent 55%);
 		pointer-events: none;
 	}
@@ -95,7 +95,7 @@
 		letter-spacing: -0.015em;
 	}
 	.hero-copy h1 .gold {
-		background: linear-gradient(115deg, #f6d47c 0%, #e8b923 45%, #c9900a 100%);
+		background: linear-gradient(115deg, #ecd28a 0%, #d9b45c 45%, #bd9a3e 100%);
 		-webkit-background-clip: text;
 		background-clip: text;
 		color: transparent;
@@ -125,22 +125,22 @@
 	.hero-frame {
 		padding: 1.5px;
 		border-radius: 28px;
-		background: linear-gradient(150deg, rgba(246, 212, 124, 0.75), rgba(232, 185, 35, 0.12) 35%, rgba(143, 191, 125, 0.45));
+		background: linear-gradient(150deg, rgba(236, 210, 138, 0.75), rgba(217, 180, 92, 0.12) 35%, rgba(143, 191, 125, 0.45));
 		box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5);
 	}
 	.hero-illus {
 		width: 100%;
 		border-radius: 26.5px;
-		background: #122419;
+		background: #16301f;
 	}
 	.hero-badge {
 		position: absolute;
 		left: -18px;
 		bottom: 28px;
-		background: rgba(10, 31, 19, 0.78);
+		background: rgba(15, 42, 28, 0.82);
 		backdrop-filter: blur(10px);
 		color: var(--text);
-		border: 1px solid rgba(232, 185, 35, 0.45);
+		border: 1px solid rgba(217, 180, 92, 0.45);
 		border-radius: 16px;
 		padding: 13px 20px;
 		box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5);

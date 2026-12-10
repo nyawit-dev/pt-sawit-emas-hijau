@@ -148,8 +148,8 @@
 	.contact-form textarea:focus {
 		outline: none;
 		border-color: var(--gold);
-		background: rgba(232, 185, 35, 0.05);
-		box-shadow: 0 0 0 4px rgba(232, 185, 35, 0.16);
+		background: rgba(217, 180, 92, 0.05);
+		box-shadow: 0 0 0 4px rgba(217, 180, 92, 0.16);
 	}
 	.form-note {
 		font-size: 0.85rem;
@@ -181,7 +181,7 @@
 		justify-content: center;
 		font-size: 1.7rem;
 		font-weight: 800;
-		box-shadow: 0 10px 24px rgba(217, 165, 20, 0.4);
+		box-shadow: 0 10px 24px rgba(185, 150, 60, 0.4);
 	}
 	@media (max-width: 860px) {
 		.contact-grid {
