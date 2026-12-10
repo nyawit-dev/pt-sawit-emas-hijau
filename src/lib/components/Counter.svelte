@@ -6,7 +6,7 @@
 		decimals = 0,
 		suffix = '',
 		prefix = '',
-		duration = 1600
+		duration = 2200
 	}: {
 		value: number;
 		decimals?: number;
@@ -28,8 +28,8 @@
 					const t0 = performance.now();
 					const tick = (t: number) => {
 						const p = Math.min(1, (t - t0) / duration);
-						// ease-out cubic
-						const eased = 1 - Math.pow(1 - p, 3);
+						// ease-out eksponensial: cepat di awal, mendarat lembut
+						const eased = p === 1 ? 1 : 1 - Math.pow(2, -10 * p);
 						shown = value * eased;
 						if (p < 1) requestAnimationFrame(tick);
 						else shown = value;

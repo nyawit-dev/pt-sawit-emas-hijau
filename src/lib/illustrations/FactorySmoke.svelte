@@ -10,6 +10,15 @@
 	aria-label="Ilustrasi pabrik kelapa sawit dengan cerobong berasap"
 	xmlns="http://www.w3.org/2000/svg"
 >
+	<defs>
+		<linearGradient id="factorySky" x1="0" y1="0" x2="0" y2="1">
+			<stop offset="0%" stop-color="#2c3a2c" />
+			<stop offset="100%" stop-color="#22301f" />
+		</linearGradient>
+	</defs>
+	<rect x="0" y="0" width="400" height="240" fill="url(#factorySky)" />
+	<circle cx="330" cy="42" r="20" fill="#f5d76e" opacity="0.7" />
+	<circle cx="330" cy="42" r="30" fill="#f5d76e" opacity="0.14" />
 	<rect x="0" y="190" width="400" height="50" fill="#22301f" />
 	<!-- cerobong -->
 	<rect x="70" y="60" width="34" height="130" fill="#4a4f4a" />

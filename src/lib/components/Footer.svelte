@@ -45,21 +45,24 @@
 
 <style>
 	footer {
-		background: #08130c;
-		border-top: 1px solid var(--line);
-		padding: 64px 0 32px;
+		background: #06130b;
+		border-top: 1px solid rgba(233, 224, 186, 0.1);
+		padding: 76px 0 36px;
 	}
 	.footer-grid {
 		display: grid;
-		grid-template-columns: 1.4fr 1fr 1fr;
-		gap: 40px;
+		grid-template-columns: 1.5fr 1fr 1fr;
+		gap: 48px;
 	}
 	.footer-brand {
-		font-size: 1.2rem;
+		font-size: 1.3rem;
+		font-family: var(--font-display);
+		letter-spacing: 0.01em;
 	}
 	.footer-grid p {
 		color: var(--muted);
-		margin-top: 8px;
+		margin-top: 10px;
+		line-height: 1.75;
 	}
 	.footer-muted {
 		font-size: 0.92rem;
@@ -67,46 +70,60 @@
 	.footer-grid nav {
 		display: flex;
 		flex-direction: column;
-		gap: 8px;
+		gap: 10px;
 	}
 	.footer-grid nav strong {
-		margin-bottom: 4px;
+		margin-bottom: 6px;
 		color: var(--gold-2);
+		font-size: 0.82rem;
+		letter-spacing: 0.16em;
+		text-transform: uppercase;
 	}
 	.footer-grid nav a {
 		color: var(--muted);
 		text-decoration: none;
+		transition: color 0.25s ease, transform 0.25s var(--ease-out);
 	}
 	.footer-grid nav a:hover {
-		color: var(--gold);
+		color: var(--gold-2);
+		transform: translateX(3px);
 	}
 	.disclaimer {
-		margin-top: 44px;
-		background: rgba(232, 185, 35, 0.07);
-		border: 1px solid rgba(232, 185, 35, 0.4);
+		margin-top: 52px;
+		background: rgba(232, 185, 35, 0.06);
+		border: 1px solid rgba(232, 185, 35, 0.38);
 		border-radius: var(--radius);
-		padding: 20px 24px;
+		padding: 24px 28px;
 	}
 	.disclaimer strong {
 		color: var(--gold-2);
+		letter-spacing: 0.04em;
 	}
 	.disclaimer p {
-		margin-top: 8px;
+		margin-top: 10px;
 		color: var(--muted);
 		font-size: 0.95rem;
+		line-height: 1.8;
 	}
 	.copyright {
-		margin-top: 28px;
+		margin-top: 32px;
+		padding-top: 24px;
+		border-top: 1px solid rgba(233, 224, 186, 0.1);
 		color: var(--muted);
 		font-size: 0.88rem;
 		text-align: center;
 	}
 	.copyright a {
 		color: var(--gold);
+		text-decoration: none;
+	}
+	.copyright a:hover {
+		color: var(--gold-2);
 	}
 	@media (max-width: 720px) {
 		.footer-grid {
 			grid-template-columns: 1fr;
+			gap: 36px;
 		}
 	}
 </style>

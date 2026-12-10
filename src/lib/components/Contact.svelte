@@ -90,51 +90,66 @@
 	.contact-grid {
 		display: grid;
 		grid-template-columns: 1fr 1fr;
-		gap: 56px;
+		gap: 64px;
 		align-items: start;
 	}
 	.contact-list {
 		list-style: none;
-		margin: 30px 0 0;
+		margin: 34px 0 0;
 		padding: 0;
 		display: grid;
-		gap: 18px;
+		gap: 20px;
 	}
 	.contact-list li {
 		display: flex;
 		flex-direction: column;
-		gap: 2px;
+		gap: 3px;
 		border-left: 3px solid var(--gold);
-		padding-left: 16px;
+		padding-left: 18px;
+	}
+	.contact-list strong {
+		font-size: 1rem;
 	}
 	.contact-list span {
 		color: var(--muted);
+		line-height: 1.7;
 	}
 	.contact-form {
 		display: grid;
-		gap: 16px;
+		gap: 18px;
+		padding: 34px;
 	}
 	.contact-form label {
 		display: grid;
-		gap: 6px;
+		gap: 7px;
 		font-weight: 600;
 		font-size: 0.95rem;
 	}
 	.contact-form input,
 	.contact-form textarea {
-		background: var(--bg);
-		border: 1px solid var(--line);
-		border-radius: 10px;
-		padding: 12px 14px;
+		background: rgba(255, 255, 255, 0.04);
+		border: 1px solid var(--line-strong);
+		border-radius: 12px;
+		padding: 13px 16px;
 		color: var(--text);
 		font: inherit;
 		font-weight: 400;
 		resize: vertical;
+		transition:
+			border-color 0.3s ease,
+			box-shadow 0.3s ease,
+			background 0.3s ease;
+	}
+	.contact-form input::placeholder,
+	.contact-form textarea::placeholder {
+		color: rgba(169, 187, 174, 0.65);
 	}
 	.contact-form input:focus,
 	.contact-form textarea:focus {
-		outline: 2px solid var(--gold);
+		outline: none;
 		border-color: var(--gold);
+		background: rgba(232, 185, 35, 0.05);
+		box-shadow: 0 0 0 4px rgba(232, 185, 35, 0.16);
 	}
 	.form-note {
 		font-size: 0.85rem;
@@ -143,25 +158,35 @@
 	}
 	.sent-box {
 		display: grid;
-		gap: 10px;
+		gap: 12px;
 		justify-items: start;
-		padding: 12px 0;
+		padding: 16px 0;
+	}
+	.sent-box h3 {
+		font-family: var(--font-display);
+		font-size: 1.5rem;
+	}
+	.sent-box p {
+		color: var(--muted);
+		line-height: 1.75;
 	}
 	.sent-icon {
-		width: 52px;
-		height: 52px;
+		width: 56px;
+		height: 56px;
 		border-radius: 50%;
-		background: var(--gold);
-		color: #1a1405;
+		background: var(--gold-grad);
+		color: #241a02;
 		display: inline-flex;
 		align-items: center;
 		justify-content: center;
-		font-size: 1.6rem;
+		font-size: 1.7rem;
 		font-weight: 800;
+		box-shadow: 0 10px 24px rgba(217, 165, 20, 0.4);
 	}
 	@media (max-width: 860px) {
 		.contact-grid {
 			grid-template-columns: 1fr;
+			gap: 48px;
 		}
 	}
 </style>

@@ -10,7 +10,7 @@
 	];
 </script>
 
-<section id="statistik" class="stats-section">
+<section id="statistik" class="stats-band">
 	<div class="container">
 		<div use:reveal>
 			<p class="eyebrow">Angka Bicara</p>
@@ -34,43 +34,87 @@
 </section>
 
 <style>
-	.stats-section {
-		background: linear-gradient(180deg, var(--bg) 0%, #0a1a10 100%);
+	.stats-band {
+		background:
+			radial-gradient(700px 300px at 15% 0%, rgba(255, 255, 255, 0.22), transparent 60%),
+			linear-gradient(135deg, #f2c531 0%, #d9a514 55%, #c9900a 100%);
+		color: var(--ink);
+	}
+	.stats-band .eyebrow {
+		color: #6d5200;
+	}
+	.stats-band .eyebrow::before {
+		background: #6d5200;
+	}
+	.stats-band .section-sub {
+		color: rgba(27, 42, 32, 0.72);
 	}
 	.stats-grid {
 		display: grid;
 		grid-template-columns: repeat(4, 1fr);
-		gap: 22px;
-		margin-top: 44px;
+		gap: 0;
+		margin-top: 56px;
+		background: rgba(255, 255, 255, 0.22);
+		border: 1px solid rgba(27, 42, 32, 0.14);
+		border-radius: var(--radius-lg);
+		box-shadow: 0 20px 44px rgba(90, 62, 0, 0.22);
+		overflow: hidden;
 	}
 	.stat {
 		text-align: center;
 		display: flex;
 		flex-direction: column;
-		gap: 6px;
+		gap: 8px;
 		align-items: center;
+		padding: 38px 22px;
+		background: transparent;
+		border: none;
+		border-radius: 0;
+		box-shadow: none;
+	}
+	.stat + .stat {
+		border-left: 1px solid rgba(27, 42, 32, 0.14);
+	}
+	.stat:hover {
+		transform: none;
+		box-shadow: none;
+		background: rgba(255, 255, 255, 0.14);
 	}
 	.stat-number {
-		font-size: clamp(2.2rem, 4vw, 3rem);
-		font-weight: 900;
-		color: var(--gold);
-		letter-spacing: -0.03em;
+		font-family: var(--font-display);
+		font-size: clamp(2.4rem, 4.4vw, 3.4rem);
+		font-weight: 700;
+		color: #12240f;
+		letter-spacing: -0.02em;
+		line-height: 1;
 	}
 	.stat-label {
-		font-size: 1.02rem;
+		font-size: 1.04rem;
+		color: var(--ink);
 	}
 	.stat-note {
 		font-size: 0.88rem;
-		color: var(--muted);
+		color: rgba(27, 42, 32, 0.66);
+		line-height: 1.6;
 	}
 	@media (max-width: 860px) {
 		.stats-grid {
 			grid-template-columns: 1fr 1fr;
 		}
+		.stat:nth-child(3) {
+			border-left: none;
+		}
+		.stat:nth-child(n + 3) {
+			border-top: 1px solid rgba(27, 42, 32, 0.14);
+		}
 	}
 	@media (max-width: 480px) {
 		.stats-grid {
 			grid-template-columns: 1fr;
+		}
+		.stat + .stat {
+			border-left: none;
+			border-top: 1px solid rgba(27, 42, 32, 0.14);
 		}
 	}
 </style>

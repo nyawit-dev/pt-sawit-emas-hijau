@@ -35,7 +35,7 @@
 	];
 </script>
 
-<section id="layanan" style="background: var(--bg-2)">
+<section id="layanan" class="section-dark-alt">
 	<div class="container">
 		<div use:reveal>
 			<p class="eyebrow">Layanan & Bisnis</p>
@@ -61,21 +61,29 @@
 	.services-grid {
 		display: grid;
 		grid-template-columns: repeat(3, 1fr);
-		gap: 22px;
-		margin-top: 44px;
+		gap: 24px;
+		margin-top: 52px;
 	}
 	.service-icon {
-		font-size: 2rem;
-		display: block;
-		margin-bottom: 14px;
+		width: 58px;
+		height: 58px;
+		border-radius: 16px;
+		background: rgba(232, 185, 35, 0.12);
+		border: 1px solid rgba(232, 185, 35, 0.32);
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		font-size: 1.65rem;
+		margin-bottom: 20px;
 	}
 	.card h3 {
-		font-size: 1.15rem;
-		margin-bottom: 8px;
+		font-size: 1.18rem;
+		margin-bottom: 10px;
 	}
 	.card p {
 		color: var(--muted);
 		font-size: 0.98rem;
+		line-height: 1.75;
 	}
 	@media (max-width: 860px) {
 		.services-grid {

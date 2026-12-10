@@ -10,6 +10,15 @@
 	aria-label="Ilustrasi pohon uang dari perkebunan sawit"
 	xmlns="http://www.w3.org/2000/svg"
 >
+	<defs>
+		<linearGradient id="moneySky" x1="0" y1="0" x2="0" y2="1">
+			<stop offset="0%" stop-color="#1d4a2c" />
+			<stop offset="100%" stop-color="#16301f" />
+		</linearGradient>
+	</defs>
+	<rect x="0" y="0" width="400" height="240" fill="url(#moneySky)" />
+	<circle cx="330" cy="42" r="20" fill="#f5d76e" opacity="0.85" />
+	<circle cx="330" cy="42" r="30" fill="#f5d76e" opacity="0.16" />
 	<rect x="0" y="190" width="400" height="50" fill="#3a2a12" />
 	<g transform="translate(200 190)">
 		<rect x="-6" y="-110" width="12" height="110" rx="5" fill="#6b4a22" />

@@ -3,7 +3,7 @@
 	import ForestVsPalm from '$lib/illustrations/ForestVsPalm.svelte';
 </script>
 
-<section id="tentang">
+<section id="tentang" class="section-light">
 	<div class="container about-grid">
 		<div use:reveal>
 			<p class="eyebrow">Tentang Kami</p>
@@ -43,43 +43,68 @@
 <style>
 	.about-grid {
 		display: grid;
-		grid-template-columns: 1.1fr 0.9fr;
-		gap: 56px;
+		grid-template-columns: 1.08fr 0.92fr;
+		gap: 64px;
 		align-items: center;
 	}
 	.values {
 		display: grid;
-		gap: 16px;
-		margin-top: 32px;
+		gap: 14px;
+		margin-top: 36px;
 	}
 	.value {
+		background: #fffdf7;
+		border: 1px solid rgba(27, 42, 32, 0.09);
 		border-left: 3px solid var(--gold);
-		padding-left: 18px;
+		border-radius: 16px;
+		padding: 20px 22px;
+		box-shadow: 0 8px 22px rgba(27, 42, 32, 0.06);
+		transition:
+			transform 0.4s var(--ease-out),
+			box-shadow 0.4s var(--ease-out);
+	}
+	.value:hover {
+		transform: translateY(-3px);
+		box-shadow: 0 16px 34px rgba(27, 42, 32, 0.12);
 	}
 	.value h3 {
-		color: var(--gold-2);
-		font-size: 1.05rem;
-		margin-bottom: 4px;
+		color: var(--ink);
+		font-size: 1.08rem;
+		margin-bottom: 5px;
 	}
 	.value p {
-		color: var(--muted);
+		color: var(--ink-muted);
+		font-size: 0.98rem;
+		line-height: 1.7;
+	}
+	.about-art {
+		position: relative;
+	}
+	.about-art::before {
+		content: '';
+		position: absolute;
+		inset: -14px 14px 14px -14px;
+		border: 1.5px solid rgba(154, 116, 0, 0.35);
+		border-radius: 28px;
+		pointer-events: none;
 	}
 	.about-illus {
+		position: relative;
 		width: 100%;
-		border-radius: var(--radius);
-		border: 1px solid var(--line);
-		box-shadow: var(--shadow);
+		border-radius: var(--radius-lg);
+		box-shadow: 0 24px 54px rgba(27, 42, 32, 0.28);
 	}
 	.caption {
-		margin-top: 14px;
+		margin-top: 18px;
 		font-size: 0.9rem;
-		color: var(--muted);
+		color: var(--ink-muted);
 		font-style: italic;
 		text-align: center;
 	}
 	@media (max-width: 860px) {
 		.about-grid {
 			grid-template-columns: 1fr;
+			gap: 48px;
 		}
 	}
 </style>

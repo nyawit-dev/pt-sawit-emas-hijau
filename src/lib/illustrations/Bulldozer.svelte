@@ -10,6 +10,15 @@
 	aria-label="Ilustrasi buldoser meratakan lahan hutan"
 	xmlns="http://www.w3.org/2000/svg"
 >
+	<defs>
+		<linearGradient id="dozerSky" x1="0" y1="0" x2="0" y2="1">
+			<stop offset="0%" stop-color="#274d2c" />
+			<stop offset="100%" stop-color="#16301f" />
+		</linearGradient>
+	</defs>
+	<rect x="0" y="0" width="400" height="240" fill="url(#dozerSky)" />
+	<circle cx="330" cy="42" r="22" fill="#f5d76e" opacity="0.85" />
+	<circle cx="330" cy="42" r="34" fill="#f5d76e" opacity="0.16" />
 	<rect x="0" y="180" width="400" height="60" fill="#3a2a12" />
 	<path d="M0 190 Q100 182 200 190 T400 188" stroke="#2a1d0c" stroke-width="3" fill="none" />
 	<!-- pohon tumbang -->

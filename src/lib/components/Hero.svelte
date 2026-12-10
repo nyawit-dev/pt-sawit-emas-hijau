@@ -15,6 +15,7 @@
 
 <section id="beranda" class="hero">
 	<div class="hero-glow" aria-hidden="true"></div>
+	<div class="hero-pattern" aria-hidden="true"></div>
 	<div class="container hero-grid">
 		<div class="hero-copy">
 			<p class="tag"><span class="blink" aria-hidden="true">●</span> Situs satire — perusahaan fiktif</p>
@@ -36,7 +37,9 @@
 			</p>
 		</div>
 		<div class="hero-art" style="transform: translateY({parallax}px)">
-			<PalmPlantation className="hero-illus" />
+			<div class="hero-frame">
+				<PalmPlantation className="hero-illus" />
+			</div>
 			<div class="hero-badge float-y">
 				<strong>Sejak 1998</strong>
 				<span>27 tahun membuka lahan</span>
@@ -54,34 +57,53 @@
 
 <style>
 	.hero {
-		padding: 168px 0 0;
+		padding: 176px 0 0;
 		overflow: hidden;
+		background:
+			radial-gradient(1000px 520px at 85% -10%, rgba(232, 185, 35, 0.14), transparent 60%),
+			radial-gradient(800px 500px at 8% 30%, rgba(74, 222, 128, 0.07), transparent 55%),
+			linear-gradient(180deg, #0a1f13 0%, #0c2617 100%);
 	}
 	.hero-glow {
 		position: absolute;
 		inset: -10% -20% auto;
 		height: 560px;
-		background: radial-gradient(ellipse at 70% 0%, rgba(232, 185, 35, 0.22), transparent 60%),
-			radial-gradient(ellipse at 20% 20%, rgba(127, 176, 105, 0.18), transparent 55%);
+		background: radial-gradient(ellipse at 70% 0%, rgba(232, 185, 35, 0.2), transparent 60%),
+			radial-gradient(ellipse at 20% 20%, rgba(143, 191, 125, 0.16), transparent 55%);
+		pointer-events: none;
+	}
+	.hero-pattern {
+		position: absolute;
+		inset: 0;
+		background-image: radial-gradient(rgba(238, 243, 234, 0.055) 1px, transparent 1px);
+		background-size: 26px 26px;
+		mask-image: linear-gradient(180deg, black 0%, transparent 75%);
 		pointer-events: none;
 	}
 	.hero-grid {
 		display: grid;
 		grid-template-columns: 1.05fr 0.95fr;
-		gap: 56px;
+		gap: 64px;
 		align-items: center;
 		position: relative;
 	}
 	.hero-copy h1 {
-		font-size: clamp(2.6rem, 6vw, 4.4rem);
-		font-weight: 900;
-		margin: 18px 0 20px;
+		font-size: clamp(3rem, 6.8vw, 5.2rem);
+		font-weight: 700;
+		line-height: 1.02;
+		margin: 22px 0 24px;
+		letter-spacing: -0.015em;
 	}
 	.hero-copy h1 .gold {
-		color: var(--gold);
+		background: linear-gradient(115deg, #f6d47c 0%, #e8b923 45%, #c9900a 100%);
+		-webkit-background-clip: text;
+		background-clip: text;
+		color: transparent;
+		font-style: italic;
 	}
 	.hero-lede {
-		font-size: 1.15rem;
+		font-size: 1.18rem;
+		line-height: 1.8;
 		color: var(--muted);
 		max-width: 540px;
 	}
@@ -89,7 +111,7 @@
 		display: flex;
 		flex-wrap: wrap;
 		gap: 14px;
-		margin: 30px 0 18px;
+		margin: 34px 0 20px;
 	}
 	.hero-note {
 		font-size: 0.85rem;
@@ -100,57 +122,74 @@
 		position: relative;
 		transition: transform 0.1s linear;
 	}
+	.hero-frame {
+		padding: 1.5px;
+		border-radius: 28px;
+		background: linear-gradient(150deg, rgba(246, 212, 124, 0.75), rgba(232, 185, 35, 0.12) 35%, rgba(143, 191, 125, 0.45));
+		box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5);
+	}
 	.hero-illus {
 		width: 100%;
-		border-radius: 24px;
-		border: 1px solid var(--line);
-		box-shadow: var(--shadow);
+		border-radius: 26.5px;
 		background: #122419;
 	}
 	.hero-badge {
 		position: absolute;
-		left: -14px;
-		bottom: 24px;
-		background: var(--gold);
-		color: #1a1405;
-		border-radius: 14px;
-		padding: 12px 18px;
-		box-shadow: var(--shadow);
+		left: -18px;
+		bottom: 28px;
+		background: rgba(10, 31, 19, 0.78);
+		backdrop-filter: blur(10px);
+		color: var(--text);
+		border: 1px solid rgba(232, 185, 35, 0.45);
+		border-radius: 16px;
+		padding: 13px 20px;
+		box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5);
 		display: flex;
 		flex-direction: column;
-		line-height: 1.3;
+		line-height: 1.35;
 	}
 	.hero-badge strong {
 		font-size: 1.15rem;
+		color: var(--gold-2);
+		font-family: var(--font-display);
+		letter-spacing: 0.01em;
 	}
 	.hero-badge span {
 		font-size: 0.82rem;
+		color: var(--muted);
 	}
 	.marquee {
-		margin-top: 72px;
-		border-top: 1px solid var(--line);
-		border-bottom: 1px solid var(--line);
-		padding: 14px 0;
+		margin-top: 84px;
+		padding: 15px 0;
 		overflow: hidden;
-		background: rgba(232, 185, 35, 0.06);
+		background: var(--gold-grad);
+		position: relative;
 	}
 	.marquee-track span {
 		font-weight: 800;
-		letter-spacing: 0.14em;
-		font-size: 0.9rem;
-		color: var(--gold);
+		letter-spacing: 0.16em;
+		font-size: 0.88rem;
+		color: #241a02;
 		white-space: nowrap;
 	}
 	@media (max-width: 860px) {
 		.hero {
-			padding-top: 128px;
+			padding-top: 132px;
 		}
 		.hero-grid {
 			grid-template-columns: 1fr;
-			gap: 40px;
+			gap: 48px;
 		}
 		.hero-badge {
-			left: 8px;
+			left: 10px;
+		}
+		.marquee {
+			margin-top: 64px;
+		}
+	}
+	@media (max-width: 420px) {
+		.hero-cta .btn {
+			width: 100%;
 		}
 	}
 </style>

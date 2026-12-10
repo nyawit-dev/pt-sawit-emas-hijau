@@ -29,7 +29,7 @@
 	];
 </script>
 
-<section id="dampak" style="background: var(--bg-2)">
+<section id="dampak" class="section-light">
 	<div class="container">
 		<div use:reveal>
 			<p class="eyebrow">Keberlanjutan™</p>
@@ -65,34 +65,48 @@
 	.claims-grid {
 		display: grid;
 		grid-template-columns: 1fr 1fr;
-		gap: 22px;
-		margin-top: 44px;
+		gap: 24px;
+		margin-top: 52px;
+	}
+	.claim {
+		display: flex;
+		flex-direction: column;
 	}
 	.claim blockquote {
-		font-size: 1.2rem;
+		font-family: var(--font-display);
+		font-size: 1.32rem;
 		font-weight: 700;
-		margin: 16px 0;
-		color: var(--gold-2);
+		line-height: 1.45;
+		margin: 18px 0 20px;
+		color: var(--ink);
 	}
 	.fact {
-		border-top: 1px dashed var(--line);
-		padding-top: 16px;
+		border-top: 1px dashed rgba(27, 42, 32, 0.22);
+		padding-top: 18px;
+		margin-top: auto;
 		display: grid;
-		gap: 10px;
+		gap: 12px;
 		align-items: start;
 	}
 	.fact p {
-		color: var(--muted);
+		color: var(--ink-muted);
+		line-height: 1.75;
 	}
 	.impact-banner {
-		margin-top: 36px;
-		background: rgba(226, 114, 91, 0.1);
-		border: 1px solid rgba(226, 114, 91, 0.4);
+		margin-top: 40px;
+		background: rgba(190, 60, 40, 0.07);
+		border: 1px solid rgba(190, 60, 40, 0.32);
+		border-left: 4px solid #b0402a;
 		border-radius: var(--radius);
-		padding: 22px 26px;
+		padding: 24px 28px;
+		box-shadow: var(--shadow-soft);
 	}
 	.impact-banner p {
-		color: var(--text);
+		color: var(--ink-soft);
+		line-height: 1.75;
+	}
+	.impact-banner strong {
+		color: #8f2f1c;
 	}
 	@media (max-width: 720px) {
 		.claims-grid {

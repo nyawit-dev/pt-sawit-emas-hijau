@@ -57,8 +57,8 @@
 	.gallery-grid {
 		display: grid;
 		grid-template-columns: 1fr 1fr;
-		gap: 22px;
-		margin-top: 44px;
+		gap: 24px;
+		margin-top: 52px;
 	}
 	.gallery-card {
 		padding: 0;
@@ -66,21 +66,27 @@
 	}
 	.gallery-card :global(.gallery-illus) {
 		width: 100%;
-		background: #122419;
+		background: linear-gradient(180deg, #1b3a24 0%, #122419 100%);
 		border-bottom: 1px solid var(--line);
+		transition: transform 0.8s var(--ease-out);
+	}
+	.gallery-card:hover :global(.gallery-illus) {
+		transform: scale(1.045);
 	}
 	.gallery-card figcaption {
-		padding: 20px 24px 24px;
+		padding: 24px 28px 28px;
 		display: flex;
 		flex-direction: column;
-		gap: 4px;
+		gap: 6px;
 	}
 	.gallery-card figcaption strong {
-		font-size: 1.1rem;
+		font-size: 1.15rem;
+		font-family: var(--font-display);
 	}
 	.gallery-card figcaption span {
 		color: var(--muted);
-		font-size: 0.95rem;
+		font-size: 0.96rem;
+		line-height: 1.7;
 	}
 	@media (max-width: 720px) {
 		.gallery-grid {
