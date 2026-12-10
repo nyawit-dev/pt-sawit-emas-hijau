@@ -7,19 +7,20 @@
 
 Company profile satu halaman untuk perusahaan sawit fiksi yang hanya mementingkan
 keuntungan dan merusak hutan. Dibangun dengan **SvelteKit + adapter-static**,
-TypeScript, dan CSS kustom — tanpa gambar eksternal, semua ilustrasi berupa inline
-SVG buatan sendiri.
+TypeScript, dan CSS kustom. Semua gambar di situs ini adalah **foto asli dari
+Pexels** (lisensi gratis), disimpan lokal di `static/images/`.
 
 ## Isi situs
 
-- **Hero** — tagline satire _"Untung dulu, hutan kemudian"_, ilustrasi SVG perkebunan
-  sawit + asap bergerak, dan marquee berjalan.
+- **Hero** — tagline satire _"Untung dulu, hutan kemudian"_, foto asli perkebunan
+  sawit dari udara, dan marquee berjalan.
 - **Tentang Kami** — profil fiktif: visi, misi, dan nilai perusahaan.
 - **Layanan** — CPO, perkebunan raksasa, ekspansi lahan, perizinan kilat, dan lainnya.
 - **Statistik animasi** — counter yang berjalan saat di-scroll: 12.400 ha hutan dibuka,
   0 pohon ditanam kembali, 98% keuntungan untuk direksi.
 - **"Keberlanjutan"** — parodi greenwashing: klaim resmi perusahaan vs fakta.
-- **Galeri** — ilustrasi SVG: buldoser, pabrik berasap, hutan vs sawit, pohon uang.
+- **Galeri** — foto asli: buldoser, pabrik berasap, transformasi lahan, dan tandan
+  buah segar.
 - **Testimoni** — testimoni fiktif dari direksi, investor, dan mantan pemilik lahan.
 - **Kontak** — kontak fiktif + formulir yang tidak mengirim data ke mana pun.
 - **Footer** — disclaimer satire yang tegas.
@@ -28,8 +29,7 @@ SVG buatan sendiri.
 
 - Animasi masuk saat scroll (`IntersectionObserver`, fade/slide-up) via action `reveal`.
 - Counter angka beranimasi pada statistik.
-- Asap bergerak (CSS keyframes), daun sawit bergoyang, marquee berjalan, parallax
-  sederhana di hero, dan transisi hover pada kartu.
+- Marquee berjalan, parallax pelan di hero, dan transisi hover pada kartu.
 - Semua animasi ringan; situs tetap berfungsi penuh sebagai HTML statis.
 
 ## Menjalankan lokal
@@ -53,6 +53,21 @@ Untuk deploy manual, atur env saat build:
 ```bash
 PAGES_BASE=/pt-sawit-emas-hijau npm run build
 ```
+
+## Kredit foto
+
+Seluruh foto di situs ini adalah foto asli dari [Pexels](https://www.pexels.com/)
+(lisensi Pexels: gratis untuk pemakaian komersial, tanpa atribusi wajib), disimpan
+lokal di `static/images/`:
+
+| File | Foto | Fotografer | Sumber |
+| ---- | ---- | ---------- | ------ |
+| `hero-perkebunan.jpg` | Perkebunan kelapa sawit dari udara | Pok Rie | https://www.pexels.com/photo/3246159/ |
+| `hutan-vs-sawit.jpg` | Kebun sawit berbatasan dengan hutan | Pok Rie | https://www.pexels.com/photo/12699316/ |
+| `buldoser.jpg` | Buldoser di lahan berdebu | Udaya Jayasiri Gunawardhana | https://www.pexels.com/photo/5731477/ |
+| `pabrik-asap.jpg` | Pabrik dengan cerobong berasap | Paolo Rossa | https://www.pexels.com/photo/37125625/ |
+| `transformasi-lahan.jpg` | Kebun sawit dan rumah desa dari udara | Dedy Eko | https://www.pexels.com/photo/32444117/ |
+| `tandan-buah-segar.jpg` | Tandan buah sawit oranye | Alisa Skripina | https://www.pexels.com/photo/39399155/ |
 
 ## Teknologi
 

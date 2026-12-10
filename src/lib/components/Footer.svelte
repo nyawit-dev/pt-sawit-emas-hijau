@@ -35,6 +35,10 @@
 				dalam pembuatan situs ini.
 			</p>
 		</div>
+		<p class="photo-credits">
+			Foto: Pok Rie, Dedy Eko, Udaya Jayasiri Gunawardhana, Paolo Rossa & Alisa
+			Skripina — via Pexels (lisensi gratis, bebas pakai).
+		</p>
 		<p class="copyright">
 			© {new Date().getFullYear()} PT Sawit Emas Hijau (fiktif) — dibuat dengan satire oleh
 			<a href="https://github.com/nyawit-dev" target="_blank" rel="noreferrer">Nyawit Dev</a>.
@@ -111,6 +115,12 @@
 		border-top: 1px solid rgba(233, 224, 186, 0.1);
 		color: var(--muted);
 		font-size: 0.88rem;
+		text-align: center;
+	}
+	.photo-credits {
+		margin-top: 20px;
+		color: var(--muted);
+		font-size: 0.82rem;
 		text-align: center;
 	}
 	.copyright a {

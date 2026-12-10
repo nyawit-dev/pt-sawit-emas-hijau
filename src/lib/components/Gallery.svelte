@@ -1,28 +1,29 @@
 <script lang="ts">
 	import { reveal } from '$lib/actions/reveal';
-	import Bulldozer from '$lib/illustrations/Bulldozer.svelte';
-	import FactorySmoke from '$lib/illustrations/FactorySmoke.svelte';
-	import ForestVsPalm from '$lib/illustrations/ForestVsPalm.svelte';
-	import MoneyTree from '$lib/illustrations/MoneyTree.svelte';
+	import { base } from '$app/paths';
 
 	const items = [
 		{
-			component: Bulldozer,
+			src: '/images/buldoser.jpg',
+			alt: 'Buldoser bekerja di lahan berdebu dengan pepohonan di latar belakang',
 			title: 'Tim Ekspansi',
 			text: 'Buldoser kami tidak pernah libur. Hutan tidak pernah sempat tumbuh kembali.'
 		},
 		{
-			component: FactorySmoke,
+			src: '/images/pabrik-asap.jpg',
+			alt: 'Pabrik dengan cerobong mengeluarkan asap ke langit biru',
 			title: 'Pabrik Kami',
 			text: 'Beroperasi 24 jam. Cerobongnya rajin, langitnya yang lelah.'
 		},
 		{
-			component: ForestVsPalm,
+			src: '/images/transformasi-lahan.jpg',
+			alt: 'Kebun kelapa sawit luas dilihat dari udara, dengan rumah-rumah desa di sekitarnya',
 			title: 'Transformasi Lahan',
 			text: 'Dari hutan menjadi kebun dalam waktu singkat. Kami menyebutnya efisiensi.'
 		},
 		{
-			component: MoneyTree,
+			src: '/images/tandan-buah-segar.jpg',
+			alt: 'Tandan buah sawit berwarna oranye di antara dedaunan hijau',
 			title: 'Pohon Uang',
 			text: 'Satu-satunya pohon yang benar-benar kami rawat sampai berbuah.'
 		}
@@ -35,14 +36,19 @@
 			<p class="eyebrow">Galeri</p>
 			<h2 class="section-title">Dokumentasi "kemajuan" kami.</h2>
 			<p class="section-sub">
-				Seluruh ilustrasi digambar khusus untuk situs ini. Tidak ada hutan yang dirugikan
-				dalam pembuatan gambar-gambar ini — tidak seperti operasi kami.
+				Seluruh foto di situs ini adalah foto asli dari Pexels. Tidak ada hutan yang
+				dirugikan dalam pembuatan situs ini — tidak seperti operasi kami.
 			</p>
 		</div>
 		<div class="gallery-grid">
 			{#each items as item, i}
 				<figure class="card gallery-card" use:reveal={i * 100}>
-					<svelte:component this={item.component} className="gallery-illus" />
+					<img
+						src="{base}{item.src}"
+						alt={item.alt}
+						class="gallery-illus"
+						loading="lazy"
+					/>
 					<figcaption>
 						<strong>{item.title}</strong>
 						<span>{item.text}</span>
@@ -64,13 +70,15 @@
 		padding: 0;
 		overflow: hidden;
 	}
-	.gallery-card :global(.gallery-illus) {
+	.gallery-card .gallery-illus {
+		display: block;
 		width: 100%;
-		background: linear-gradient(180deg, #1b3a24 0%, #16301f 100%);
+		aspect-ratio: 5 / 3;
+		object-fit: cover;
 		border-bottom: 1px solid var(--line);
 		transition: transform 0.8s var(--ease-out);
 	}
-	.gallery-card:hover :global(.gallery-illus) {
+	.gallery-card:hover .gallery-illus {
 		transform: scale(1.045);
 	}
 	.gallery-card figcaption {

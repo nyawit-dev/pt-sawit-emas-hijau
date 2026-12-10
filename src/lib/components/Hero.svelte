@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import PalmPlantation from '$lib/illustrations/PalmPlantation.svelte';
+	import { base } from '$app/paths';
 
 	let parallax = $state(0);
 
@@ -38,7 +38,12 @@
 		</div>
 		<div class="hero-art" style="transform: translateY({parallax}px)">
 			<div class="hero-frame">
-				<PalmPlantation className="hero-illus" />
+				<img
+					src="{base}/images/hero-perkebunan.jpg"
+					alt="Perkebunan kelapa sawit luas dilihat dari udara, di samping jalan desa"
+					class="hero-illus"
+					fetchpriority="high"
+				/>
 			</div>
 			<div class="hero-badge drift-soft">
 				<strong>Sejak 1998</strong>
@@ -129,7 +134,10 @@
 		box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5);
 	}
 	.hero-illus {
+		display: block;
 		width: 100%;
+		aspect-ratio: 16 / 9;
+		object-fit: cover;
 		border-radius: 26.5px;
 		background: #16301f;
 	}

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { reveal } from '$lib/actions/reveal';
-	import ForestVsPalm from '$lib/illustrations/ForestVsPalm.svelte';
+	import { base } from '$app/paths';
 </script>
 
 <section id="tentang" class="section-light">
@@ -34,7 +34,12 @@
 			</div>
 		</div>
 		<div class="about-art" use:reveal={150}>
-			<ForestVsPalm className="about-illus" />
+			<img
+				src="{base}/images/hutan-vs-sawit.jpg"
+				alt="Hutan tropis yang berbatasan langsung dengan kebun kelapa sawit"
+				class="about-illus"
+				loading="lazy"
+			/>
 			<p class="caption">Kiri: dulu. Kanan: sekarang. Kami menyebutnya "transformasi".</p>
 		</div>
 	</div>
@@ -90,7 +95,10 @@
 	}
 	.about-illus {
 		position: relative;
+		display: block;
 		width: 100%;
+		aspect-ratio: 3 / 2;
+		object-fit: cover;
 		border-radius: var(--radius-lg);
 		box-shadow: 0 24px 54px rgba(27, 42, 32, 0.28);
 	}

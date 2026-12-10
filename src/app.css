@@ -326,56 +326,6 @@ section {
 	}
 }
 
-/* --- Asap/kabut: naik pelan, membesar sedikit, memudar lembut ---
-   Durasi lambat (12 dtk), kenaikan kecil, opasitas puncak rendah,
-   dan blur halus supaya terasa seperti kabut sungguhan. */
-@keyframes smoke-rise {
-	0% {
-		transform: translateY(0) translateX(0) scale(1);
-		opacity: 0;
-	}
-	22% {
-		opacity: 0.3;
-	}
-	60% {
-		transform: translateY(-26px) translateX(7px) scale(1.18);
-		opacity: 0.2;
-	}
-	100% {
-		transform: translateY(-46px) translateX(-4px) scale(1.28);
-		opacity: 0;
-	}
-}
-
-.smoke-puff {
-	animation: smoke-rise 12s var(--ease-soft) infinite;
-	transform-origin: center bottom;
-	filter: blur(1.5px);
-}
-
-.smoke-puff:nth-child(2) {
-	animation-delay: 4s;
-}
-.smoke-puff:nth-child(3) {
-	animation-delay: 8s;
-}
-
-/* --- Daun sawit: goyangan angin pelan, sudut kecil (±1°), durasi lambat --- */
-@keyframes sway {
-	0%,
-	100% {
-		transform: rotate(-1deg);
-	}
-	50% {
-		transform: rotate(1deg);
-	}
-}
-
-.sway {
-	animation: sway 11s ease-in-out infinite;
-	transform-origin: bottom center;
-}
-
 /* --- Melayang lembut: naik 3px saja, durasi 9 detik (bukan pantulan) --- */
 @keyframes drift-soft {
 	0%,
@@ -389,55 +339,6 @@ section {
 
 .drift-soft {
 	animation: drift-soft 9s ease-in-out infinite;
-}
-
-/* --- Kilau pelan: perubahan opasitas lembut, tanpa gerakan --- */
-@keyframes shimmer {
-	0%,
-	100% {
-		opacity: 0.82;
-	}
-	50% {
-		opacity: 1;
-	}
-}
-
-.shimmer {
-	animation: shimmer 4.5s ease-in-out infinite;
-}
-
-/* --- Matahari bergeser halus seperti pergerakan cahaya siang --- */
-@keyframes sun-drift {
-	from {
-		transform: translateX(-8px);
-	}
-	to {
-		transform: translateX(8px);
-	}
-}
-
-.sun-drift {
-	animation: sun-drift 16s ease-in-out infinite alternate;
-}
-
-/* --- Kabut tipis di kejauhan: hanyut pelan --- */
-@keyframes haze-drift {
-	0% {
-		opacity: 0.22;
-		transform: translateX(0);
-	}
-	50% {
-		opacity: 0.38;
-		transform: translateX(14px);
-	}
-	100% {
-		opacity: 0.22;
-		transform: translateX(0);
-	}
-}
-
-.haze-drift {
-	animation: haze-drift 14s ease-in-out infinite;
 }
 
 /* --- Marquee: diperlambat jauh (75 dtk) agar tidak mengganggu --- */
