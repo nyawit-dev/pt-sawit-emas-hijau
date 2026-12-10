@@ -1,0 +1,167 @@
+<script lang="ts">
+	import { reveal } from '$lib/actions/reveal';
+
+	let name = $state('');
+	let email = $state('');
+	let message = $state('');
+	let sent = $state(false);
+
+	function submit(event: SubmitEvent) {
+		event.preventDefault();
+		// Situs statis fiktif: tidak ada backend. Simulasikan pengiriman.
+		sent = true;
+	}
+</script>
+
+<section id="kontak">
+	<div class="container contact-grid">
+		<div use:reveal>
+			<p class="eyebrow">Kontak</p>
+			<h2 class="section-title">Hubungi kami — kalau berani.</h2>
+			<p class="section-sub">
+				Kantor kami terbuka untuk investor, pemasok, dan siapa pun yang tidak menanyakan
+				soal hutan. Pertanyaan soal hutan akan kami teruskan ke divisi yang tidak ada.
+			</p>
+			<ul class="contact-list">
+				<li>
+					<strong>Kantor Pusat (fiktif)</strong>
+					<span>Jl. Lahan Gambut No. 404, Kalimantan Fiktif, Indonesia</span>
+				</li>
+				<li>
+					<strong>Telepon</strong>
+					<span>+62 800-000-404 (tidak pernah diangkat aktivis)</span>
+				</li>
+				<li>
+					<strong>Email</strong>
+					<span>halo@sawitemashijau.fiktif</span>
+				</li>
+				<li>
+					<strong>Jam kerja</strong>
+					<span>Senin–Sabtu, 08.00–17.00. Hutan bekerja 24 jam untuk kami.</span>
+				</li>
+			</ul>
+		</div>
+		<form class="card contact-form" use:reveal={150} onsubmit={submit}>
+			{#if sent}
+				<div class="sent-box">
+					<span class="sent-icon" aria-hidden="true">✓</span>
+					<h3>Pesan terkirim!*</h3>
+					<p>
+						*Ke kotak masuk fiktif kami. Tidak ada yang akan membalas, karena kami tidak
+						benar-benar ada.
+					</p>
+					<button
+						type="button"
+						class="btn btn-ghost"
+						onclick={() => {
+							sent = false;
+							name = '';
+							email = '';
+							message = '';
+						}}>Kirim pesan lain</button
+					>
+				</div>
+			{:else}
+				<label>
+					Nama
+					<input type="text" bind:value={name} required placeholder="Nama Anda" />
+				</label>
+				<label>
+					Email
+					<input type="email" bind:value={email} required placeholder="email@contoh.id" />
+				</label>
+				<label>
+					Pesan
+					<textarea
+						bind:value={message}
+						required
+						rows="4"
+						placeholder="Tulis pesan Anda… (mis. “Tolong jangan tebang hutan saya”)"
+					></textarea>
+				</label>
+				<button type="submit" class="btn btn-gold">Kirim Pesan</button>
+				<p class="form-note">Formulir ini fiktif dan tidak mengirim data ke mana pun.</p>
+			{/if}
+		</form>
+	</div>
+</section>
+
+<style>
+	.contact-grid {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 56px;
+		align-items: start;
+	}
+	.contact-list {
+		list-style: none;
+		margin: 30px 0 0;
+		padding: 0;
+		display: grid;
+		gap: 18px;
+	}
+	.contact-list li {
+		display: flex;
+		flex-direction: column;
+		gap: 2px;
+		border-left: 3px solid var(--gold);
+		padding-left: 16px;
+	}
+	.contact-list span {
+		color: var(--muted);
+	}
+	.contact-form {
+		display: grid;
+		gap: 16px;
+	}
+	.contact-form label {
+		display: grid;
+		gap: 6px;
+		font-weight: 600;
+		font-size: 0.95rem;
+	}
+	.contact-form input,
+	.contact-form textarea {
+		background: var(--bg);
+		border: 1px solid var(--line);
+		border-radius: 10px;
+		padding: 12px 14px;
+		color: var(--text);
+		font: inherit;
+		font-weight: 400;
+		resize: vertical;
+	}
+	.contact-form input:focus,
+	.contact-form textarea:focus {
+		outline: 2px solid var(--gold);
+		border-color: var(--gold);
+	}
+	.form-note {
+		font-size: 0.85rem;
+		color: var(--muted);
+		font-style: italic;
+	}
+	.sent-box {
+		display: grid;
+		gap: 10px;
+		justify-items: start;
+		padding: 12px 0;
+	}
+	.sent-icon {
+		width: 52px;
+		height: 52px;
+		border-radius: 50%;
+		background: var(--gold);
+		color: #1a1405;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		font-size: 1.6rem;
+		font-weight: 800;
+	}
+	@media (max-width: 860px) {
+		.contact-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>
